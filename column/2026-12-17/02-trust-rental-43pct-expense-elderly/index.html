@@ -7,6 +7,17 @@
   <meta name="description" content="會計師指出，財政部今年5月的解釋令讓符合條件的不動產信託出租，無法提出實際費用單據時可按租金收入43%計算費用；但受託人的記帳義務並未免除，個案由國稅局認定。">
   <meta name="author" content="許欣霈">
   <meta name="theme-color" content="#f6f2ec">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("yishilu-theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", "#1c1916");
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="canonical" href="https://yishilu-daily.github.io/column/2026-12-17/02-trust-rental-43pct-expense-elderly/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +40,7 @@
   <meta name="twitter:image" content="https://yishilu-daily.github.io/media/2026-12-17/02-trust-rental-43pct-expense-elderly.jpg">
   <link rel="icon" href="/assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=19">
+  <link rel="stylesheet" href="/assets/style.css?v=21">
   
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "房子交付信託出租，沒單據也能按租金43%扣費用：長輩用房子養老，稅不再比自己出租重｜藝世錄金融理財日報", "url": "https://yishilu-daily.github.io/column/2026-12-17/02-trust-rental-43pct-expense-elderly/", "description": "會計師指出，財政部今年5月的解釋令讓符合條件的不動產信託出租，無法提出實際費用單據時可按租金收入43%計算費用；但受託人的記帳義務並未免除，個案由國稅局認定。", "image": "https://yishilu-daily.github.io/media/2026-12-17/02-trust-rental-43pct-expense-elderly.jpg", "inLanguage": "zh-Hant", "author": {"@type": "Person", "name": "許欣霈"}}</script>
 </head>
@@ -43,6 +54,7 @@
         <a href="/archive/" >彙整</a>
         <a href="/about/" >關於</a>
         <a href="/tools/car-accident/" >車禍工具</a>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="切換為深色模式">深色模式</button>
       </nav>
     </div>
   </header>
@@ -62,5 +74,6 @@
       <p class="footer-meta">© 2026 許欣霈 · 藝世錄金融理財日報</p>
     </div>
   </footer>
+  <script src="/assets/theme.js?v=1"></script>
 </body>
 </html>

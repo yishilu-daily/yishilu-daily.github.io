@@ -7,6 +7,17 @@
   <meta name="description" content="新台幣兌美元12月4日盤中一度跌破33元，終場收32.981元、貶值3.5分；央行外匯局表示，待聯準會升息、通膨受抑後，強勢美元格局大致見頂，並提醒匯率預期對資金流向的影響可能超過利差。">
   <meta name="author" content="許欣霈">
   <meta name="theme-color" content="#f6f2ec">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("yishilu-theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", "#1c1916");
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="canonical" href="https://yishilu-daily.github.io/column/2026-12-05/01-strong-usd-twd-weakens-family-fx/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +40,7 @@
   <meta name="twitter:image" content="https://yishilu-daily.github.io/media/2026-12-05/01-strong-usd-twd-weakens-family-fx.jpg">
   <link rel="icon" href="/assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=19">
+  <link rel="stylesheet" href="/assets/style.css?v=21">
   
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "新台幣跌破33元又拉回：央行說強勢美元待升息後見頂，外幣規劃先看用途｜藝世錄金融理財日報", "url": "https://yishilu-daily.github.io/column/2026-12-05/01-strong-usd-twd-weakens-family-fx/", "description": "新台幣兌美元12月4日盤中一度跌破33元，終場收32.981元、貶值3.5分；央行外匯局表示，待聯準會升息、通膨受抑後，強勢美元格局大致見頂，並提醒匯率預期對資金流向的影響可能超過利差。", "image": "https://yishilu-daily.github.io/media/2026-12-05/01-strong-usd-twd-weakens-family-fx.jpg", "inLanguage": "zh-Hant", "author": {"@type": "Person", "name": "許欣霈"}}</script>
 </head>
@@ -43,6 +54,7 @@
         <a href="/archive/" >彙整</a>
         <a href="/about/" >關於</a>
         <a href="/tools/car-accident/" >車禍工具</a>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="切換為深色模式">深色模式</button>
       </nav>
     </div>
   </header>
@@ -63,5 +75,6 @@
       <p class="footer-meta">© 2026 許欣霈 · 藝世錄金融理財日報</p>
     </div>
   </footer>
+  <script src="/assets/theme.js?v=1"></script>
 </body>
 </html>

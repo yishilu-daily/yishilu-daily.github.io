@@ -7,6 +7,17 @@
   <meta name="description" content="台南市政府與民間業者合作的微型保險，首度納入符合國民年金保費減免資格的新住民，由市府集體投保、免繳保費，提供最高30萬元的意外身故及失能保障。">
   <meta name="author" content="許欣霈">
   <meta name="theme-color" content="#f6f2ec">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("yishilu-theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", "#1c1916");
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="canonical" href="https://yishilu-daily.github.io/column/2026-11-28/05-microinsurance-new-residents-tainan/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +40,7 @@
   <meta name="twitter:image" content="https://yishilu-daily.github.io/media/2026-11-28/05-microinsurance-new-residents-tainan.jpg">
   <link rel="icon" href="/assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=19">
+  <link rel="stylesheet" href="/assets/style.css?v=21">
   
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "台南微型保險首度納入新住民，免繳保費享意外保障｜藝世錄金融理財日報", "url": "https://yishilu-daily.github.io/column/2026-11-28/05-microinsurance-new-residents-tainan/", "description": "台南市政府與民間業者合作的微型保險，首度納入符合國民年金保費減免資格的新住民，由市府集體投保、免繳保費，提供最高30萬元的意外身故及失能保障。", "image": "https://yishilu-daily.github.io/media/2026-11-28/05-microinsurance-new-residents-tainan.jpg", "inLanguage": "zh-Hant", "author": {"@type": "Person", "name": "許欣霈"}}</script>
 </head>
@@ -43,6 +54,7 @@
         <a href="/archive/" >彙整</a>
         <a href="/about/" >關於</a>
         <a href="/tools/car-accident/" >車禍工具</a>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="切換為深色模式">深色模式</button>
       </nav>
     </div>
   </header>
@@ -63,5 +75,6 @@
       <p class="footer-meta">© 2026 許欣霈 · 藝世錄金融理財日報</p>
     </div>
   </footer>
+  <script src="/assets/theme.js?v=1"></script>
 </body>
 </html>

@@ -7,6 +7,17 @@
   <meta name="description" content="台北國稅局提醒，經常居住在台灣的國民過世後，海外財產也要併入遺產總額，在死亡日起六個月內申報；已在當地繳納的遺產稅，可憑當地納稅憑證扣抵，但扣抵金額有上限。">
   <meta name="author" content="許欣霈">
   <meta name="theme-color" content="#f6f2ec">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("yishilu-theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", "#1c1916");
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="canonical" href="https://yishilu-daily.github.io/column/2026-11-24/01-overseas-estate-tax-filing/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +40,7 @@
   <meta name="twitter:image" content="https://yishilu-daily.github.io/media/2026-11-24/01-overseas-estate-tax-filing.jpg">
   <link rel="icon" href="/assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=19">
+  <link rel="stylesheet" href="/assets/style.css?v=21">
   
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "爸媽在海外有存款、房子或股票？過世後也要併入台灣遺產稅申報，已繳外國稅可扣抵但有上限｜藝世錄金融理財日報", "url": "https://yishilu-daily.github.io/column/2026-11-24/01-overseas-estate-tax-filing/", "description": "台北國稅局提醒，經常居住在台灣的國民過世後，海外財產也要併入遺產總額，在死亡日起六個月內申報；已在當地繳納的遺產稅，可憑當地納稅憑證扣抵，但扣抵金額有上限。", "image": "https://yishilu-daily.github.io/media/2026-11-24/01-overseas-estate-tax-filing.jpg", "inLanguage": "zh-Hant", "author": {"@type": "Person", "name": "許欣霈"}}</script>
 </head>
@@ -43,6 +54,7 @@
         <a href="/archive/" >彙整</a>
         <a href="/about/" >關於</a>
         <a href="/tools/car-accident/" >車禍工具</a>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="切換為深色模式">深色模式</button>
       </nav>
     </div>
   </header>
@@ -63,5 +75,6 @@
       <p class="footer-meta">© 2026 許欣霈 · 藝世錄金融理財日報</p>
     </div>
   </footer>
+  <script src="/assets/theme.js?v=1"></script>
 </body>
 </html>

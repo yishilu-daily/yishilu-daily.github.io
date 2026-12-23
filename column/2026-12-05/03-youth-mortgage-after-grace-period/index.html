@@ -7,6 +7,17 @@
   <meta name="description" content="房市專家引述審計報告指出，首波新青安核貸戶若按寬限期結束後的本息攤還試算，約35.66%每月房貸將超過收入四成、19.9%超過五成；他提醒以寬限期後月付金計算還款能力，並預留至少半年緊急預備金。">
   <meta name="author" content="許欣霈">
   <meta name="theme-color" content="#f6f2ec">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("yishilu-theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", "#1c1916");
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="canonical" href="https://yishilu-daily.github.io/column/2026-12-05/03-youth-mortgage-after-grace-period/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +40,7 @@
   <meta name="twitter:image" content="https://yishilu-daily.github.io/media/2026-12-05/03-youth-mortgage-after-grace-period.jpg">
   <link rel="icon" href="/assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=19">
+  <link rel="stylesheet" href="/assets/style.css?v=21">
   
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "寬限期一到月付翻倍：近2成新青安屋主房貸恐超過收入一半｜藝世錄金融理財日報", "url": "https://yishilu-daily.github.io/column/2026-12-05/03-youth-mortgage-after-grace-period/", "description": "房市專家引述審計報告指出，首波新青安核貸戶若按寬限期結束後的本息攤還試算，約35.66%每月房貸將超過收入四成、19.9%超過五成；他提醒以寬限期後月付金計算還款能力，並預留至少半年緊急預備金。", "image": "https://yishilu-daily.github.io/media/2026-12-05/03-youth-mortgage-after-grace-period.jpg", "inLanguage": "zh-Hant", "author": {"@type": "Person", "name": "許欣霈"}}</script>
 </head>
@@ -43,6 +54,7 @@
         <a href="/archive/" >彙整</a>
         <a href="/about/" >關於</a>
         <a href="/tools/car-accident/" >車禍工具</a>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="切換為深色模式">深色模式</button>
       </nav>
     </div>
   </header>
@@ -63,5 +75,6 @@
       <p class="footer-meta">© 2026 許欣霈 · 藝世錄金融理財日報</p>
     </div>
   </footer>
+  <script src="/assets/theme.js?v=1"></script>
 </body>
 </html>
