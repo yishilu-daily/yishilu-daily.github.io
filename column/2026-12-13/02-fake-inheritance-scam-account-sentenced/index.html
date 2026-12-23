@@ -7,6 +7,17 @@
   <meta name="description" content="台中一名工程公司負責人相信網友「空海大師」可讓他繼承7500萬元遺產，依指示提供帳戶、提領712萬元購買虛擬貨幣轉出，台中地院依詐欺罪判他4年徒刑，可上訴。">
   <meta name="author" content="許欣霈">
   <meta name="theme-color" content="#f6f2ec">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("yishilu-theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", "#1c1916");
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="canonical" href="https://yishilu-daily.github.io/column/2026-12-13/02-fake-inheritance-scam-account-sentenced/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +40,7 @@
   <meta name="twitter:image" content="https://yishilu-daily.github.io/media/2026-12-13/02-fake-inheritance-scam-account-sentenced.jpg">
   <link rel="icon" href="/assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=19">
+  <link rel="stylesheet" href="/assets/style.css?v=21">
   
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "為了「繼承7500萬遺產」交出公司帳戶，一毛沒拿到還被判4年：真正的繼承長什麼樣子？｜藝世錄金融理財日報", "url": "https://yishilu-daily.github.io/column/2026-12-13/02-fake-inheritance-scam-account-sentenced/", "description": "台中一名工程公司負責人相信網友「空海大師」可讓他繼承7500萬元遺產，依指示提供帳戶、提領712萬元購買虛擬貨幣轉出，台中地院依詐欺罪判他4年徒刑，可上訴。", "image": "https://yishilu-daily.github.io/media/2026-12-13/02-fake-inheritance-scam-account-sentenced.jpg", "inLanguage": "zh-Hant", "author": {"@type": "Person", "name": "許欣霈"}}</script>
 </head>
@@ -43,6 +54,7 @@
         <a href="/archive/" >彙整</a>
         <a href="/about/" >關於</a>
         <a href="/tools/car-accident/" >車禍工具</a>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="切換為深色模式">深色模式</button>
       </nav>
     </div>
   </header>
@@ -63,5 +75,6 @@
       <p class="footer-meta">© 2026 許欣霈 · 藝世錄金融理財日報</p>
     </div>
   </footer>
+  <script src="/assets/theme.js?v=1"></script>
 </body>
 </html>

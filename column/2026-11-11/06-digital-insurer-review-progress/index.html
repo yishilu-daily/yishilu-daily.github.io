@@ -7,6 +7,17 @@
   <meta name="description" content="金管會保險局10日表示，數位保險公司目前有兩家產險、一家壽險團隊送件，最快的兩家已完成首輪外部審查、正在補件；未來營運後一體適用新一代清償能力制度（TIS），監理標準與傳統保險公司一致。">
   <meta name="author" content="許欣霈">
   <meta name="theme-color" content="#f6f2ec">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("yishilu-theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", "#1c1916");
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="canonical" href="https://yishilu-daily.github.io/column/2026-11-11/06-digital-insurer-review-progress/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +40,7 @@
   <meta name="twitter:image" content="https://yishilu-daily.github.io/media/2026-11-11/06-digital-insurer-review-progress.jpg">
   <link rel="icon" href="/assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=19">
+  <link rel="stylesheet" href="/assets/style.css?v=21">
   
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "數位保險公司審查進度曝光：「2產1壽」申請中，未來買保險會更簡單嗎？｜藝世錄金融理財日報", "url": "https://yishilu-daily.github.io/column/2026-11-11/06-digital-insurer-review-progress/", "description": "金管會保險局10日表示，數位保險公司目前有兩家產險、一家壽險團隊送件，最快的兩家已完成首輪外部審查、正在補件；未來營運後一體適用新一代清償能力制度（TIS），監理標準與傳統保險公司一致。", "image": "https://yishilu-daily.github.io/media/2026-11-11/06-digital-insurer-review-progress.jpg", "inLanguage": "zh-Hant", "author": {"@type": "Person", "name": "許欣霈"}}</script>
 </head>
@@ -43,6 +54,7 @@
         <a href="/archive/" >彙整</a>
         <a href="/about/" >關於</a>
         <a href="/tools/car-accident/" >車禍工具</a>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="切換為深色模式">深色模式</button>
       </nav>
     </div>
   </header>
@@ -62,5 +74,6 @@
       <p class="footer-meta">© 2026 許欣霈 · 藝世錄金融理財日報</p>
     </div>
   </footer>
+  <script src="/assets/theme.js?v=1"></script>
 </body>
 </html>

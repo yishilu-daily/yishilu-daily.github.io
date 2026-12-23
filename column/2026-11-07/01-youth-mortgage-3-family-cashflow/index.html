@@ -7,6 +7,17 @@
   <meta name="description" content="青安3.0延續利息補貼並提高新婚、育兒家庭額度，但新增年齡、所得與區域房價上限；首購利率中位數已升至約2.60%，家庭更要把頭期款與月付壓力一起算清楚。">
   <meta name="author" content="許欣霈">
   <meta name="theme-color" content="#f6f2ec">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("yishilu-theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", "#1c1916");
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="canonical" href="https://yishilu-daily.github.io/column/2026-11-07/01-youth-mortgage-3-family-cashflow/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +40,7 @@
   <meta name="twitter:image" content="https://yishilu-daily.github.io/media/2026-11-07/01-youth-mortgage-3-family-cashflow.jpg">
   <link rel="icon" href="/assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=19">
+  <link rel="stylesheet" href="/assets/style.css?v=21">
   
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "青安3.0聚焦新婚育兒：貸得到，還要問家裡每月還扛不扛得住｜藝世錄金融理財日報", "url": "https://yishilu-daily.github.io/column/2026-11-07/01-youth-mortgage-3-family-cashflow/", "description": "青安3.0延續利息補貼並提高新婚、育兒家庭額度，但新增年齡、所得與區域房價上限；首購利率中位數已升至約2.60%，家庭更要把頭期款與月付壓力一起算清楚。", "image": "https://yishilu-daily.github.io/media/2026-11-07/01-youth-mortgage-3-family-cashflow.jpg", "inLanguage": "zh-Hant", "author": {"@type": "Person", "name": "許欣霈"}}</script>
 </head>
@@ -43,6 +54,7 @@
         <a href="/archive/" >彙整</a>
         <a href="/about/" >關於</a>
         <a href="/tools/car-accident/" >車禍工具</a>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="切換為深色模式">深色模式</button>
       </nav>
     </div>
   </header>
@@ -64,5 +76,6 @@
       <p class="footer-meta">© 2026 許欣霈 · 藝世錄金融理財日報</p>
     </div>
   </footer>
+  <script src="/assets/theme.js?v=1"></script>
 </body>
 </html>

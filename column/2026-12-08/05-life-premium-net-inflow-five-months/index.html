@@ -7,6 +7,17 @@
   <meta name="description" content="保發中心統計，10月壽險業總保費收入2,372億元、年增18.9%，扣除給付後淨流入210.6億元，連續五個月淨流入。前十月新契約保費年增57.4%，業者指主要受惠股市多頭帶動投資型與分紅保單。">
   <meta name="author" content="許欣霈">
   <meta name="theme-color" content="#f6f2ec">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("yishilu-theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", "#1c1916");
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="canonical" href="https://yishilu-daily.github.io/column/2026-12-08/05-life-premium-net-inflow-five-months/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +40,7 @@
   <meta name="twitter:image" content="https://yishilu-daily.github.io/media/2026-12-08/05-life-premium-net-inflow-five-months.jpg">
   <link rel="icon" href="/assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=19">
+  <link rel="stylesheet" href="/assets/style.css?v=21">
   
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "壽險保費連五個月淨流入，前十月累計2,439億元：投資型熱賣之外，保障別忘了｜藝世錄金融理財日報", "url": "https://yishilu-daily.github.io/column/2026-12-08/05-life-premium-net-inflow-five-months/", "description": "保發中心統計，10月壽險業總保費收入2,372億元、年增18.9%，扣除給付後淨流入210.6億元，連續五個月淨流入。前十月新契約保費年增57.4%，業者指主要受惠股市多頭帶動投資型與分紅保單。", "image": "https://yishilu-daily.github.io/media/2026-12-08/05-life-premium-net-inflow-five-months.jpg", "inLanguage": "zh-Hant", "author": {"@type": "Person", "name": "許欣霈"}}</script>
 </head>
@@ -43,6 +54,7 @@
         <a href="/archive/" >彙整</a>
         <a href="/about/" >關於</a>
         <a href="/tools/car-accident/" >車禍工具</a>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="切換為深色模式">深色模式</button>
       </nav>
     </div>
   </header>
@@ -63,5 +75,6 @@
       <p class="footer-meta">© 2026 許欣霈 · 藝世錄金融理財日報</p>
     </div>
   </footer>
+  <script src="/assets/theme.js?v=1"></script>
 </body>
 </html>

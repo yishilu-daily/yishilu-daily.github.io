@@ -7,6 +7,17 @@
   <meta name="description" content="風傳媒刊出地政士實務案例：母親留下600多萬元存款與1間房，三名子女各自主張照顧時數、代墊醫療費與同住陪伴應多分；律師指出遺產原則上按應繼分平均分配。">
   <meta name="author" content="許欣霈">
   <meta name="theme-color" content="#f6f2ec">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("yishilu-theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", "#1c1916");
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="canonical" href="https://yishilu-daily.github.io/column/2026-11-18/02-caregiver-sibling-inheritance-split/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +40,7 @@
   <meta name="twitter:image" content="https://yishilu-daily.github.io/media/2026-11-18/02-caregiver-sibling-inheritance-split.jpg">
   <link rel="icon" href="/assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=19">
+  <link rel="stylesheet" href="/assets/style.css?v=21">
   
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "照顧爸媽最久就能多分遺產嗎？三兄妹爭房變「孝順打卡比賽」｜藝世錄金融理財日報", "url": "https://yishilu-daily.github.io/column/2026-11-18/02-caregiver-sibling-inheritance-split/", "description": "風傳媒刊出地政士實務案例：母親留下600多萬元存款與1間房，三名子女各自主張照顧時數、代墊醫療費與同住陪伴應多分；律師指出遺產原則上按應繼分平均分配。", "image": "https://yishilu-daily.github.io/media/2026-11-18/02-caregiver-sibling-inheritance-split.jpg", "inLanguage": "zh-Hant", "author": {"@type": "Person", "name": "許欣霈"}}</script>
 </head>
@@ -43,6 +54,7 @@
         <a href="/archive/" >彙整</a>
         <a href="/about/" >關於</a>
         <a href="/tools/car-accident/" >車禍工具</a>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="切換為深色模式">深色模式</button>
       </nav>
     </div>
   </header>
@@ -64,5 +76,6 @@
       <p class="footer-meta">© 2026 許欣霈 · 藝世錄金融理財日報</p>
     </div>
   </footer>
+  <script src="/assets/theme.js?v=1"></script>
 </body>
 </html>

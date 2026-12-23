@@ -7,6 +7,17 @@
   <meta name="description" content="經濟日報報導，立法院三讀性工法、就保法修正，產假延長為14週，育兒留停可用到孩子8歲，津貼雙親合計最多18個月、合計約平均投保薪資八成，2027年元旦起實施。">
   <meta name="author" content="許欣霈">
   <meta name="theme-color" content="#f6f2ec">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem("yishilu-theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", "#1c1916");
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="canonical" href="https://yishilu-daily.github.io/column/2026-11-14/03-parental-leave-family-budget/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +40,7 @@
   <meta name="twitter:image" content="https://yishilu-daily.github.io/media/2026-11-14/03-parental-leave-family-budget.jpg">
   <link rel="icon" href="/assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css?v=19">
+  <link rel="stylesheet" href="/assets/style.css?v=21">
   
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "育兒大禮包三讀：產假14週、留停津貼最高領到8成，家庭預算可以重新排一次｜藝世錄金融理財日報", "url": "https://yishilu-daily.github.io/column/2026-11-14/03-parental-leave-family-budget/", "description": "經濟日報報導，立法院三讀性工法、就保法修正，產假延長為14週，育兒留停可用到孩子8歲，津貼雙親合計最多18個月、合計約平均投保薪資八成，2027年元旦起實施。", "image": "https://yishilu-daily.github.io/media/2026-11-14/03-parental-leave-family-budget.jpg", "inLanguage": "zh-Hant", "author": {"@type": "Person", "name": "許欣霈"}}</script>
 </head>
@@ -43,6 +54,7 @@
         <a href="/archive/" >彙整</a>
         <a href="/about/" >關於</a>
         <a href="/tools/car-accident/" >車禍工具</a>
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="切換為深色模式">深色模式</button>
       </nav>
     </div>
   </header>
@@ -62,5 +74,6 @@
       <p class="footer-meta">© 2026 許欣霈 · 藝世錄金融理財日報</p>
     </div>
   </footer>
+  <script src="/assets/theme.js?v=1"></script>
 </body>
 </html>
